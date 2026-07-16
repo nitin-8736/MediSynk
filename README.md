@@ -102,16 +102,106 @@ The platform is designed to simplify hospital workflows, reduce manual processes
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
-```
+```text
 MediSynk/
 │
-├── admin/
-├── frontend/
-├── backend/
-├── README.md
-└── .gitignore
+├── 📁 admin
+│   ├── 📁 public
+│   ├── 📁 src
+│   │   ├── 📁 assets
+│   │   ├── 📁 components
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Sidebar.jsx
+│   │   ├── 📁 context
+│   │   │   ├── AdminContext.jsx
+│   │   │   ├── AppContext.jsx
+│   │   │   └── DoctorContext.jsx
+│   │   ├── 📁 pages
+│   │   │   ├── 📁 Admin
+│   │   │   │   ├── AddDoctor.jsx
+│   │   │   │   ├── AllAppointments.jsx
+│   │   │   │   ├── Dashboard.jsx
+│   │   │   │   └── DoctorsList.jsx
+│   │   │   └── 📁 Doctor
+│   │   │       ├── DoctorAppointments.jsx
+│   │   │       ├── DoctorDashboard.jsx
+│   │   │       ├── DoctorProfile.jsx
+│   │   │       └── Login.jsx
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── .gitignore
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── vite.config.js
+│   ├── index.html
+│   └── README.md
+│
+├── 📁 backend
+│   ├── 📁 config
+│   │   ├── cloudinary.js
+│   │   └── mongodb.js
+│   ├── 📁 controllers
+│   │   ├── adminController.js
+│   │   ├── doctorController.js
+│   │   └── userController.js
+│   ├── 📁 middleware
+│   │   ├── authAdmin.js
+│   │   ├── authDoctor.js
+│   │   ├── authUser.js
+│   │   └── multer.js
+│   ├── 📁 models
+│   │   ├── appointmentModel.js
+│   │   ├── doctorModel.js
+│   │   └── userModel.js
+│   ├── 📁 routes
+│   │   ├── adminRoute.js
+│   │   ├── doctorRoute.js
+│   │   └── userRoute.js
+│   ├── server.js
+│   ├── .gitignore
+│   ├── package.json
+│   └── package-lock.json
+│
+├── 📁 frontend
+│   ├── 📁 public
+│   ├── 📁 src
+│   │   ├── 📁 assets
+│   │   ├── 📁 Components
+│   │   │   ├── Banner.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Header.jsx
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── RelatedDoctors.jsx
+│   │   │   ├── SpecialtyMenu.jsx
+│   │   │   └── TopDoctors.jsx
+│   │   ├── 📁 context
+│   │   │   └── AppContext.jsx
+│   │   ├── 📁 Pages
+│   │   │   ├── About.jsx
+│   │   │   ├── Appointment.jsx
+│   │   │   ├── Contact.jsx
+│   │   │   ├── Doctors.jsx
+│   │   │   ├── Home.jsx
+│   │   │   ├── Login.jsx
+│   │   │   ├── MyAppointments.jsx
+│   │   │   └── MyProfile.jsx
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── .gitignore
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── tailwind.config.js
+│   ├── vite.config.js
+│   ├── index.html
+│   └── README.md
+│
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
 ---
